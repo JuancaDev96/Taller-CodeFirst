@@ -1,0 +1,6 @@
+@Xpertus.TallerEF.API_HostAddress = http://localhost:5082
+
+GET {{Xpertus.TallerEF.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
